@@ -148,7 +148,7 @@ export default function Contact() {
           Accept: 'application/json',
         },
         body: JSON.stringify({
-          access_key: '4ef82ef2-c4d2-4e04-8769-6889d3f08622', // Masukkan Access Key Web3Forms Anda di sini
+          access_key: import.meta.env.VITE_WEB3FORMS_ACCESS_KEY, // Masukkan Access Key Web3Forms Anda di sini
           name: form.name,
           email: form.email,
           subject: form.subject,
